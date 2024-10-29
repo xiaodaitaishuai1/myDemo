@@ -1,0 +1,5 @@
+/build
+/debug
+/release
+proguardMapping.txt
+/src/main/java/com/example/glidedemo/views/pinlockview/
